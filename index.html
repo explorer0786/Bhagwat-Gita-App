@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita AI Guidance - Divine Wisdom</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- STYLES FOR CLEAR ALL BUTTON --- */
+        .bookmarked-section-header,
+        .saved-poetry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .clear-btn {
+            background: none;
+            border: 1px solid #e2e8f0; /* Light border */
+            color: #a0aec0; /* Muted text color */
+            padding: 6px 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px; /* Space between icon and text */
+        }
+
+        .clear-btn:hover {
+            background-color: #fef2f2; /* Light red hover background */
+            color: #ef4444; /* Red color on hover for delete action */
+            border-color: #fca5a5;
+        }
+
+        .clear-btn i {
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">
+                    <img src="Saarthi__4_-removebg-preview.png" alt="Saarthi Logo" class="logo-img">
+                </h1>
+                <div class="language-selector">
+                    <select id="languageSelect" onchange="changeLanguage()">
+                        <option value="en">English</option>
+                        <option value="hi">हिंदी (Hindi)</option>
+                        <option value="te">తెలుగు (Telugu)</option>
+                        <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                        <option value="ta">தமிழ் (Tamil)</option>
+                        <option value="sa">संस्कृत (Sanskrit)</option>
+                        <option value="bn">বাংলা (Bengali)</option>
+                        <option value="mr">मराठी (Marathi)</option>
+                        <option value="fr">Français (French)</option>
+                        <option value="or">ଓଡ଼ିଆ (Odia)</option>
+                        <option value="gu">ગુજરાતી (Gujarati)</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="stats-section">
+                <div class="stat-card">
+                    <i class="fas fa-fire"></i>
+                    <div class="stat-info">
+                        <span class="stat-number" id="streakCount">0</span>
+                        <span class="stat-label">Day Streak</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-bookmark"></i>
+                    <div class="stat-info">
+                        <span class="stat-number" id="bookmarkCount">0</span>
+                        <span class="stat-label">Bookmarked</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-history"></i>
+                    <div class="stat-info">
+                        <span class="stat-number" id="historyCount">0</span>
+                        <span class="stat-label">Sessions</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <h2>Seek Divine Guidance</h2>
+                <textarea
+                    id="userQuery"
+                    placeholder="Share your concerns, questions, or challenges. The wisdom of the Gita will guide you..."
+                    rows="4"
+                ></textarea>
+
+                <div class="quick-problems">
+                    <h3>Quick Spiritual Queries</h3>
+                    <div class="problem-buttons">
+                        <button onclick="setQuickProblem('I am feeling anxious and stressed')">
+                            <i class="fas fa-brain"></i> Anxiety & Stress
+                        </button>
+                        <button onclick="setQuickProblem('I am confused about my life purpose')">
+                            <i class="fas fa-compass"></i> Life Purpose
+                        </button>
+                        <button onclick="setQuickProblem('I am struggling with difficult relationships')">
+                            <i class="fas fa-heart"></i> Relationships
+                        </button>
+                        <button onclick="setQuickProblem('I need motivation and inspiration')">
+                            <i class="fas fa-star"></i> Motivation
+                        </button>
+                        <button onclick="setQuickProblem('I am dealing with loss and grief')">
+                            <i class="fas fa-dove"></i> Grief & Loss
+                        </button>
+                        <button onclick="setQuickProblem('I want to find inner peace')">
+                            <i class="fas fa-peace"></i> Inner Peace
+                        </button>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="seekGuidanceBtn" onclick="findGuidance()" class="primary-btn">
+                        <i class="fas fa-search"></i> Seek Guidance
+                    </button>
+                    <button onclick="showJournal()" class="journal-btn">
+                        <i class="fas fa-pen-nib"></i> My Reflection
+                    </button>
+                    <button onclick="getRandomShloka()" class="secondary-btn">
+                        <i class="fas fa-random"></i> Random Wisdom
+                    </button>
+                    <button onclick="showMantras()" class="mantras-btn">
+                        <i class="fas fa-om"></i> Sacred Mantras
+                    </button>
+                    <button id="aiVideoBtn" onclick="showKrishnaVideo()" class="video-btn">
+                        <i class="fas fa-video"></i> AI Video
+                    </button>
+                </div>
+            </div>
+
+            <div id="loadingSpinner" class="spinner-container" style="display: none;">
+                <div class="spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-text">Connecting with divine wisdom...</div>
+                </div>
+            </div>
+
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <div class="shloka-card">
+                    <div class="card-header">
+                        <h3>Divine Shloka</h3>
+                        <div class="card-actions">
+                            <button id="bookmarkBtn" onclick="bookmarkShloka()" class="icon-btn" title="Bookmark">
+                                <i class="far fa-bookmark"></i>
+                            </button>
+                            <button onclick="shareWisdom()" class="icon-btn" title="Share">
+                                <i class="fas fa-share"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="shloka-content">
+                        <div class="shloka-sanskrit">
+                            <p id="shlokaText"></p>
+                            <button onclick="speakShloka('shlokaText')" class="listen-btn">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+
+                        <div class="shloka-translation">
+                            <h4>Translation</h4>
+                            <p id="translationText"></p>
+                            <button onclick="speakText('translationText')" class="listen-btn">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+
+                        <div class="shloka-explanation">
+                            <h4>Explanation</h4>
+                            <p id="explanationText"></p>
+                        </div>
+
+                        <div class="personalized-guidance">
+                            <h4>Personalized Guidance</h4>
+                            <p id="guidanceText"></p>
+                            <button onclick="speakText('guidanceText')" class="listen-btn">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+
+                        <div class="keywords">
+                            <h4>Key Concepts</h4>
+                            <div id="keywordsList" class="keywords-list"></div>
+                        </div>
+                        
+                        <div class="feature-buttons-container">
+                            <button id="deepDiveBtn" onclick="getDeepDive()" class="deep-dive-btn">
+                                <i class="fas fa-microscope"></i> Deep Dive Analysis
+                            </button>
+    
+                            <button id="poetryModeBtn" onclick="showPoetryOptions()" class="poetry-btn">
+                                <i class="fas fa-feather-alt"></i> Poetry Mode
+                            </button>
+                            <button id="meditateBtn" onclick="startMeditation()" class="meditate-btn">
+                                <i class="fas fa-spa"></i> Meditate
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="journalModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-pen-nib"></i> The Path of Reflection</h3>
+                <button onclick="closeJournal()" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div id="journalAnalysisSection" class="journal-analysis" style="display:none;"></div>
+                <div class="journal-input-area">
+                    <textarea id="journalEntry" placeholder="How are you feeling today? What's on your mind?"></textarea>
+                    <button onclick="saveJournalEntry()" class="primary-btn"><i class="fas fa-save"></i> Save Reflection</button>
+                </div>
+                <div class="journal-history">
+                    <h4>Your Recent Reflections</h4>
+                    <div id="journalList">
+                        <p class="no-entries">Your journal is empty. Write your first reflection above.</p>
+                    </div>
+                     <button onclick="analyzeJournal()" id="analyzeJournalBtn" class="secondary-btn" style="width: 100%; margin-top: 15px; justify-content: center;">
+                        <i class="fas fa-brain"></i> Analyze My Path
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="meditationModal" class="modal" style="display: none;">
+        <div class="modal-content meditation-modal-content">
+            <video id="meditationVideo" loop playsinline class="meditation-video-element">
+                <source src="meditation_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="meditation-overlay-content">
+                <div class="modal-header">
+                    <h3><i class="fas fa-spa"></i> Guided Meditation</h3>
+                    <button onclick="closeMeditationModal()" class="close-btn"><i class="fas fa-times"></i></button>
+                </div>
+                <div id="meditationContent" class="modal-body">
+                    <div class="loading-text">Crafting your personalized meditation script...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+            <div id="deepDiveModal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Deep Philosophical Analysis</h3>
+                        <button onclick="closeDeepDive()" class="close-btn">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="deepDiveContent" class="deep-dive-content">
+                            <div class="loading-text">Analyzing philosophical concepts...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="poetryModal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Poetry Mode - Choose Your Style</h3>
+                        <button onclick="closePoetryModal()" class="close-btn">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="poetry-styles">
+                            <div class="style-grid">
+                                <button class="style-btn" onclick="generatePoetry('modern')">
+                                    <i class="fas fa-city"></i>
+                                    <span>Modern</span>
+                                    <small>Contemporary language and metaphors</small>
+                                </button>
+                                <button class="style-btn" onclick="generatePoetry('classical')">
+                                    <i class="fas fa-scroll"></i>
+                                    <span>Classical</span>
+                                    <small>Traditional devotional style</small>
+                                </button>
+                                <button class="style-btn" onclick="generatePoetry('haiku')">
+                                    <i class="fas fa-leaf"></i>
+                                    <span>Haiku</span>
+                                    <small>Japanese-inspired brief verses</small>
+                                </button>
+                                <button class="style-btn" onclick="generatePoetry('free-verse')">
+                                    <i class="fas fa-wind"></i>
+                                    <span>Free Verse</span>
+                                    <small>Natural rhythm and imagery</small>
+                                </button>
+                                <button class="style-btn" onclick="generatePoetry('sonnet')">
+                                    <i class="fas fa-crown"></i>
+                                    <span>Sonnet</span>
+                                    <small>Shakespearean 14-line form</small>
+                                </button>
+                                <button class="style-btn" onclick="generatePoetry('spoken-word')">
+                                    <i class="fas fa-microphone"></i>
+                                    <span>Spoken Word</span>
+                                    <small>Rhythmic contemporary style</small>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="poetryContent" class="poetry-content" style="display: none;">
+                            <div class="poetry-header">
+                                <h4 id="poetryStyleTitle"></h4>
+                                <div class="poetry-actions">
+                                    <button onclick="speakPoetry()" class="icon-btn" title="Listen to Poetry">
+                                        <i class="fas fa-volume-up"></i>
+                                    </button>
+                                    <button onclick="sharePoetry()" class="icon-btn" title="Share Poetry">
+                                        <i class="fas fa-share"></i>
+                                    </button>
+                                    <button onclick="savePoetry()" class="icon-btn" title="Save Poetry">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="poetryText" class="poetry-text"></div>
+                            <button onclick="showPoetryStyles()" class="secondary-btn" style="margin-top: 20px;">
+                                <i class="fas fa-arrow-left"></i> Try Another Style
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="mantrasModal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Sacred Mantras - Choose Your Practice</h3>
+                        <button onclick="closeMantrasModal()" class="close-btn">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="mantras-selection">
+                            <div class="mantras-grid">
+                                <button class="mantra-btn" onclick="selectMantra(1)">
+                                    <i class="fas fa-heart"></i>
+                                    <span>Om Mani Padme Hum</span>
+                                    <small>Compassion & Purification</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(2)">
+                                    <i class="fas fa-sun"></i>
+                                    <span>Gayatri Mantra</span>
+                                    <small>Wisdom & Enlightenment</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(3)">
+                                    <i class="fas fa-om"></i>
+                                    <span>Om Namah Shivaya</span>
+                                    <small>Inner Transformation</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(4)">
+                                    <i class="fas fa-music"></i>
+                                    <span>Hare Krishna</span>
+                                    <small>Divine Love & Joy</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(5)">
+                                    <i class="fas fa-elephant"></i>
+                                    <span>Om Gam Ganapataye</span>
+                                    <small>Remove Obstacles</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(6)">
+                                    <i class="fas fa-infinity"></i>
+                                    <span>So Hum</span>
+                                    <small>Self Realization</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(7)">
+                                    <i class="fas fa-dove"></i>
+                                    <span>Om Shanti</span>
+                                    <small>Universal Peace</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(8)">
+                                    <i class="fas fa-spa"></i>
+                                    <span>Gate Gate Paragate</span>
+                                    <small>Transcendence</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(9)">
+                                    <i class="fas fa-book"></i>
+                                    <span>Om Aim Saraswatyai</span>
+                                    <small>Knowledge & Creativity</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(10)">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Maha Mrityunjaya</span>
+                                    <small>Healing & Protection</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(11)">
+                                    <i class="fas fa-globe"></i>
+                                    <span>Lokah Samastah</span>
+                                    <small>Universal Compassion</small>
+                                </button>
+                                <button class="mantra-btn" onclick="selectMantra(12)">
+                                    <i class="fas fa-water"></i>
+                                    <span>Sacred Rivers</span>
+                                    <small>Purification</small>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="mantraDisplay" class="mantra-display" style="display: none;">
+                            <div class="mantra-header">
+                                <h4 id="selectedMantraTitle"></h4>
+                                <div class="mantra-controls">
+                                    <button id="playPauseBtn" onclick="toggleMantraPlayback()" class="play-pause-btn">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                    <button id="loopBtn" onclick="toggleLoop()" class="loop-btn" title="Toggle Loop">
+                                        <i class="fas fa-redo"></i>
+                                    </button>
+                                    <div class="volume-control">
+                                        <i class="fas fa-volume-down"></i>
+                                        <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0.7" onchange="adjustVolume()">
+                                        <i class="fas fa-volume-up"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mantra-content">
+                                <div class="mantra-sanskrit">
+                                    <h5>Sanskrit</h5>
+                                    <p id="displayMantraSanskrit" class="sanskrit-text"></p>
+                                </div>
+
+                                <div class="mantra-pronunciation">
+                                    <h5>Pronunciation Guide</h5>
+                                    <p id="displayMantraTransliteration" class="pronunciation-text"></p>
+                                </div>
+
+                                <div class="mantra-meaning">
+                                    <h5>Meaning</h5>
+                                    <p id="displayMantraMeaning"></p>
+                                </div>
+
+                                <div class="mantra-explanation">
+                                    <h5>Spiritual Significance</h5>
+                                    <p id="displayMantraExplanation"></p>
+                                </div>
+
+                                <div class="mantra-benefits">
+                                    <h5>Benefits</h5>
+                                    <div id="displayMantraBenefits" class="benefits-tags"></div>
+                                </div>
+
+                                <div class="chanting-guide">
+                                    <h5><i class="fas fa-lightbulb"></i> Chanting Guide</h5>
+                                    <p id="displayChantingGuide" class="guide-text"></p>
+                                </div>
+
+                                <div class="mantra-actions">
+                                    <button onclick="shareMantra()" class="action-btn">
+                                        <i class="fas fa-share"></i> Share Mantra
+                                    </button>
+                                    <button onclick="favoriteMantra()" class="action-btn">
+                                        <i class="far fa-heart"></i> Add to Favorites
+                                    </button>
+                                    <button onclick="setMantraTimer()" class="action-btn">
+                                        <i class="fas fa-clock"></i> Set Timer
+                                    </button>
+                                </div>
+
+                                <div class="tradition-info">
+                                    <span id="displayTradition" class="tradition-badge"></span>
+                                </div>
+                            </div>
+
+                            <button onclick="backToMantrasSelection()" class="secondary-btn" style="margin-top: 20px;">
+                                <i class="fas fa-arrow-left"></i> Choose Another Mantra
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             <div id="videoModal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Divine Video Guidance</h3>
+                        <button onclick="closeVideoModal()" class="close-btn">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="videoContainer" class="video-container">
+                            <div class="loading-text">Generating your divine video...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bookmarkedSection" class="bookmarked-section" style="display: none;">
+                <div class="bookmarked-section-header">
+                    <h3><i class="fas fa-bookmark"></i> Most Bookmarked Wisdom</h3>
+                    <button class="clear-btn" onclick="clearAllBookmarks()">
+                        <i class="fas fa-trash-alt"></i> Clear All
+                    </button>
+                </div>
+                <div id="bookmarkedList" class="bookmarked-list">
+                    <p class="no-bookmarks">No bookmarks yet. Start exploring to save your favorite shlokas!</p>
+                </div>
+            </div>
+
+            <div id="savedPoetrySection" class="saved-poetry-section" style="display: none;">
+                <div class="saved-poetry-header">
+                    <h3><i class="fas fa-heart"></i> Your Poetry Collection</h3>
+                    <button class="clear-btn" onclick="clearAllPoetry()">
+                        <i class="fas fa-trash-alt"></i> Clear All
+                    </button>
+                </div>
+                <div id="savedPoetryList" class="saved-poetry-list">
+                    <p class="no-poetry">No saved poetry yet. Use Poetry Mode to create and save beautiful verses!</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2025 Gita AI Guidance - Timeless wisdom for modern life</p>
+            <div class="footer-links">
+                <a href="#" onclick="showAbout()">About</a>
+                <a href="#" onclick="showPrivacy()">Privacy</a>
+                <a href="#" onclick="showContact()">Contact</a>
+            </div>
+        </footer>
+    </div>
+
+    <div id="confirmModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 450px; text-align: center;">
+            <div class="modal-header" style="justify-content: center;">
+                <h3 id="confirmTitle">Confirm Action</h3>
+            </div>
+            <div class="modal-body">
+                <p id="confirmMessage" style="margin-bottom: 30px; font-size: 16px; color: #4a5568;"></p>
+                <div class="action-buttons" style="justify-content: center; gap: 20px;">
+                    <button id="confirmCancelBtn" class="secondary-btn">Cancel</button>
+                    <button id="confirmOkBtn" class="primary-btn" style="background: #ff6b6b;">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="aboutModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 650px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-info-circle" style="color: #667eea;"></i> About Saarthi</h3>
+                <button onclick="closeAbout()" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body" style="text-align: left; line-height: 1.7;">
+                <p style="font-size: 1.1rem; font-weight: 500; color: #4a5568; margin-bottom: 1rem;">Your AI Spiritual Companion</p>
+                <p>Saarthi is a web application designed to bring the timeless wisdom of the Bhagavad Gita to your daily life. Acting as a digital guide, Saarthi provides personalized spiritual guidance, interpretations, and reflective tools to help you navigate modern challenges with ancient insight.</p>
+                <h4 style="margin-top: 20px; margin-bottom: 10px; color: #4a5568;">Core Features:</h4>
+                <ul style="list-style-position: inside; padding-left: 10px;">
+                    <li><b>AI-Powered Guidance:</b> Ask a question and receive a relevant shloka with personalized guidance.</li>
+                    <li><b>Multi-Language Support:</b> Access wisdom in various languages.</li>
+                    <li><b>Deep Dive Analysis:</b> Explore the philosophical depth of key concepts.</li>
+                    <li><b>Poetry Mode:</b> Transform teachings into beautiful poetry in various styles.</li>
+                    <li><b>Sacred Mantras:</b> Engage in meditative practice with powerful mantras and audio.</li>
+                    <li><b>Personalization:</b> Track your journey with a daily streak, bookmarks, and saved poetry.</li>
+                </ul>
+                 <h4 style="margin-top: 20px; margin-bottom: 10px; color: #4a5568;">Technology:</h4>
+                 <p>Saarthi is powered by a Python Flask backend, utilizing the Groq API for fast language processing. Shloka relevance is determined using Sentence Transformers and a ChromaDB vector database.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="privacyModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 650px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-shield-alt" style="color: #667eea;"></i> Privacy Policy</h3>
+                <button onclick="closePrivacy()" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body" style="text-align: left; line-height: 1.7;">
+                <p>Your privacy is important to us. Saarthi is designed to be a personal tool, and we are transparent about how data is handled.</p>
+                <h4 style="margin-top: 20px; margin-bottom: 10px; color: #4a5568;">Data Storage (Local)</h4>
+                <p>All your personal interaction data, including your <b>daily streak, bookmarked shlokas, saved poetry, and session history</b>, is stored locally on your device using your browser's <code>localStorage</code>. This data is not transmitted to our servers.</p>
+                <h4 style="margin-top: 20px; margin-bottom: 10px; color: #4a5568;">API Communication (Anonymous)</h4>
+                <p>When you seek guidance or use AI features, your query is sent anonymously to our backend to generate a response using the Groq language model. We <b>do not</b> store or log these queries.</p>
+                 <h4 style="margin-top: 20px; margin-bottom: 10px; color: #4a5568;">Your Control</h4>
+                <p>You can clear your bookmarks and poetry collection at any time. To clear all data, you can clear your browser's site data for this page.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="contactModal" class="modal" style="display: none;">
+        <div class="modal-content" style="max-width: 550px;">
+            <div class="modal-header">
+                <h3><i class="fas fa-envelope" style="color: #667eea;"></i> Get in Touch</h3>
+                <button onclick="closeContact()" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body" style="text-align: center; line-height: 1.7;">
+                <p>We welcome your feedback and suggestions to make Saarthi a better spiritual companion for everyone.</p>
+                <p style="margin-top: 20px;">For feedback, support, or feature requests, please open an issue on our project's GitHub repository.</p>
+                <p style="margin-top: 20px;">For other inquiries, you can reach the development team at:<br><b>contact@saarthi-ai-dev.com</b><br><small>(Please note this is a placeholder email for this project.)</small></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="krishnaVideoModal" class="modal" style="display: none;">
+        <div class="modal-content video-modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-crown"></i> Krishna AI Video Guidance</h3>
+                <button onclick="closeKrishnaVideoModal()" class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div id="videoRequestForm" class="video-request-form">
+                    <div class="krishna-intro">
+                        <div class="krishna-avatar">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h4>Seek Personal Guidance from Lord Krishna</h4>
+                        <p>Share your deepest concerns, and Lord Krishna will personally guide you through a divine video message filled with wisdom from the Bhagavad Gita.</p>
+                    </div>
+                    <div class="video-form">
+                        <div class="form-group">
+                            <label for="krishnaPrompt">Your Question/Concern</label>
+                            <textarea
+                                 id="krishnaPrompt"
+                                 placeholder="Share what's troubling you... Krishna will provide divine guidance tailored to your situation"
+                                rows="4"
+                            ></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="videoLength">Video Length</label>
+                                <select id="videoLength">
+                                    <option value="90">90 seconds - Brief Guidance</option>
+                                    <option value="120" selected>2 minutes - Standard</option>
+                                    <option value="180">3 minutes - Deep Wisdom</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="guidanceStyle">Guidance Style</label>
+                                <select id="guidanceStyle">
+                                    <option value="compassionate">Compassionate</option>
+                                    <option value="practical">Practical</option>
+                                    <option value="philosophical">Philosophical</option>
+                                    <option value="encouraging">Encouraging</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="video-options">
+                            <h5><i class="fas fa-sliders-h"></i> Video Preferences</h5>
+                            <div class="options-grid">
+                                <label class="option-card">
+                                    <input type="radio" name="videoSetting" value="vrindavan" checked>
+                                    <div class="option-content">
+                                        <i class="fas fa-tree"></i>
+                                        <span>Vrindavan Forest</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="videoSetting" value="kurukshetra">
+                                    <div class="option-content">
+                                        <i class="fas fa-mountain"></i>
+                                        <span>Kurukshetra</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="videoSetting" value="temple">
+                                    <div class="option-content">
+                                        <i class="fas fa-place-of-worship"></i>
+                                        <span>Divine Temple</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="videoSetting" value="cosmic">
+                                    <div class="option-content">
+                                        <i class="fa-solid fa-star"></i>
+                                        <span>Cosmic Vision</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <button id="generateVideoBtn" onclick="generateKrishnaVideo()" class="generate-video-btn">
+                            <i class="fas fa-magic"></i> Generate Krishna's Guidance
+                        </button>
+                    </div>
+                </div>
+                <div id="videoGenerationProgress" class="video-progress" style="display: none;">
+                    <div class="progress-header">
+                        <div class="krishna-avatar generating">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h4>Krishna is preparing your divine guidance...</h4>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="progress-step active" id="step1">
+                            <i class="fas fa-scroll"></i>
+                            <span>Crafting Divine Script</span>
+                        </div>
+                        <div class="progress-step" id="step2">
+                            <i class="fas fa-microphone"></i>
+                            <span>Creating Divine Voice</span>
+                        </div>
+                        <div class="progress-step" id="step3">
+                            <i class="fas fa-video"></i>
+                            <span>Generating Sacred Image</span>
+                        </div>
+                        <div class="progress-step" id="step4">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Blessing Complete</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">Generating your personalized guidance from Lord Krishna...</p>
+                </div>
+                <div id="generatedVideoDisplay" class="video-display" style="display: none;">
+                    <div class="video-header">
+                        <div class="krishna-avatar completed">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h4>Divine Guidance from Lord Krishna</h4>
+                        <p>Your personalized message is ready</p>
+                    </div>
+                    <div class="video-container" id="generatedImageContainer">
+                        <img id="krishnaImageDisplay" src="" alt="Divine Guidance from Krishna" style="width: 100%; max-width: 100%; border-radius: 15px; background-color: #000;">
+                    </div>
+
+                    <div class="audio-player" id="krishnaAudioControls" style="margin-top: 15px;">
+                        <button id="playKrishnaAudioBtn" onclick="playKrishnaGuidance()" class="audio-play-btn" title="Listen to Guidance Script">
+                            <i class="fas fa-play"></i>
+                        </button>
+                         <div style="flex:1; text-align: left; padding-left: 15px; color: #718096; font-size: 14px;">Listen to the generated script</div>
+                        <span class="audio-time" id="audioTime"></span>
+                    </div>
+                    
+                    <div class="video-script" id="generatedScript" style="margin-top: 15px; max-height: 150px; overflow-y: auto; background: rgba(142, 68, 173, 0.05); padding: 15px; border-radius: 10px; line-height: 1.6;">
+                        </div>
+
+                    <div class="video-actions">
+                        <button onclick="downloadVideo()" class="action-btn">
+                            <i class="fas fa-download"></i> Download Script
+                        </button>
+                        <button onclick="shareKrishnaVideo()" class="action-btn">
+                            <i class="fas fa-share"></i> Share Wisdom
+                        </button>
+                        <button onclick="saveToFavorites()" class="action-btn">
+                            <i class="fas fa-heart"></i> Save
+                        </button>
+                    </div>
+                    <div class="video-details">
+                        <div class="detail-item">
+                            <strong>Duration:</strong> <span id="videoDuration">2:00</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Generated:</strong> <span id="videoTimestamp"></span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Setting:</strong> <span id="videoSetting">Vrindavan Forest</span>
+                        </div>
+                    </div>
+                    <button onclick="createNewVideo()" class="secondary-btn" style="margin-top: 20px;">
+                        <i class="fas fa-plus"></i> Create Another Message
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

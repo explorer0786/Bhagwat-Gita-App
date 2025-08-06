@@ -1,0 +1,641 @@
+[
+    {
+        "shloka": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ॥",
+        "translation": "You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions. (Verse 1)",
+        "explanation": "Focus on your duty without attachment to the result. This is from instance 1.",
+        "keywords": ["duty","work","result","expectation","karma"]
+    },
+    {
+    "shloka": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥",
+    "translation": "Whenever there is a decline in righteousness and an increase in unrighteousness, O Bharata, at that time I manifest Myself on earth.",
+    "explanation": "Lord Krishna assures that whenever dharma (righteousness) declines and adharma (unrighteousness) rises, He incarnates to restore balance. This shloka emphasizes divine intervention in times of crisis and the promise of protection and guidance from the Supreme.",
+    "keywords": ["dharma", "adharma", "krishna", "avatar", "righteousness", "intervention", "gita_4_7"]
+    },
+    {
+    "shloka": "ध्यायतो विषयान्पुंसः संगस्तेषूपजायते। संगात्संजायते कामः कामात्क्रोधोऽभिजायते॥",
+    "translation": "While contemplating the objects of the senses, a person develops attachment for them. From attachment comes desire, and from desire arises anger.",
+    "explanation": "This verse explains the sequence of downfall. When one constantly thinks about sense objects, attachment is born. Attachment leads to desire, and when desires are unfulfilled, it leads to frustration and eventually anger. It highlights the importance of regulating one’s thoughts to maintain inner peace.",
+    "keywords": ["desire", "attachment", "anger", "mind_control", "sense_objects", "gita_2_62"]
+    },
+    {
+    "shloka": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः। स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति॥",
+    "translation": "From anger arises delusion; from delusion, confusion of memory; from confusion of memory, the destruction of intelligence; and from the destruction of intelligence, one perishes.",
+    "explanation": "This verse continues the chain reaction of emotional disturbance. When anger arises, it clouds one’s judgment and leads to delusion. Delusion causes forgetfulness of what is right and wrong, which then destroys the intellect (discriminative power). With a lost intellect, a person can no longer make wise decisions, leading to self-destruction.",
+    "keywords": ["anger", "delusion", "memory_loss", "intellect", "destruction", "mind", "gita_2_63"]
+    },
+    {
+    "shloka": "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति। स्थित्वास्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति॥",
+    "translation": "This is the divine state, O Partha. Having attained this, one is not deluded. Being established in this state even at the time of death, one attains Brahman.",
+    "explanation": "Lord Krishna describes the state of steady wisdom (Brahmi Sthiti) — a state of perfect peace and self-realization. One who reaches this state is free from delusion and attains liberation (Brahma-nirvana), even if they maintain this state at the time of death.",
+    "keywords": ["brahmi_sthiti", "liberation", "wisdom", "non_delusion", "death", "nirvana", "gita_2_72"]
+    },
+    {
+    "shloka": "तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया। उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः॥",
+    "translation": "Learn the truth by approaching a spiritual master. Inquire from them with humility, reverence, and service. The wise who have realized the truth will impart knowledge to you.",
+    "explanation": "This verse emphasizes the proper way of acquiring true knowledge. By approaching realized teachers with humility and a desire to serve and learn, one becomes qualified to receive the highest wisdom about the self and the ultimate reality.",
+    "keywords": ["knowledge", "teacher", "humility", "wisdom", "truth", "self_realization", "gita_4_34"]
+    },
+    {
+    "shloka": "तस्मादसक्तः सततं कार्यं कर्म समाचर। असक्तो ह्याचरन् कर्म परं आप्नोति पूरुषः॥",
+    "translation": "Therefore, without attachment, constantly perform your duty, for by performing duty without attachment, one attains the Supreme.",
+    "explanation": "Krishna instructs Arjuna to act without attachment. A person who performs their responsibilities selflessly, without craving for rewards, progresses spiritually and eventually reaches the Supreme Goal (moksha).",
+    "keywords": ["karma_yoga", "duty", "detachment", "supreme_goal", "action", "gita_3_19"]
+    },
+    {
+    "shloka": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्। स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः॥",
+    "translation": "From whom all living beings come into being, and by whom the universe is pervaded—by worshipping Him through one's own duties, one attains perfection.",
+    "explanation": "This verse urges one to worship the Divine not only through rituals but by performing one's own prescribed duties sincerely. Such karma yoga leads to perfection and divine realization.",
+    "keywords": ["creation", "karma", "duty", "perfection", "worship", "gita_18_46"]
+    },
+    {
+    "shloka": "श्रेयान् स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥",
+    "translation": "It is better to fail in one’s own duty than to succeed in the duty of another. Death in one's own duty is better; the duty of another is fraught with fear.",
+    "explanation": "This verse teaches the importance of following one's own dharma (duty), even if imperfectly. Performing someone else’s duty, even perfectly, is dangerous and can lead to inner conflict and downfall.",
+    "keywords": ["dharma", "self_duty", "fear", "swadharma", "paradharma", "gita_3_35"]
+    },
+    {
+    "shloka": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः। स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते॥",
+    "translation": "Whatever a great man does, others follow. The standard he sets by his actions, people pursue.",
+    "explanation": "This verse explains the role of leadership and setting examples. Influential or exemplary individuals have a responsibility, as society tends to imitate their actions. Therefore, their conduct should be ideal.",
+    "keywords": ["leadership", "example", "influence", "role_model", "behavior", "gita_3_21"]
+    },
+  {
+    "shloka": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः। स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति॥",
+    "translation": "From anger arises delusion; from delusion, confusion of memory; from confusion of memory, the destruction of intelligence; and from the destruction of intelligence, one perishes.",
+    "explanation": "Anger leads to delusion, which clouds memory and judgment. This ultimately results in loss of wisdom and self-destruction. Krishna warns against uncontrolled emotions.",
+    "keywords": ["anger", "delusion", "memory", "intellect", "destruction", "emotion", "gita_2_63"]
+  },
+  {
+    "shloka": "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति। स्थित्वास्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति॥",
+    "translation": "This is the divine state, O Partha. Having attained this, one is not deluded. Being established in this state even at the time of death, one attains Brahman.",
+    "explanation": "Krishna explains the state of perfect wisdom. Remaining in this state at the time of death leads to ultimate liberation.",
+    "keywords": ["brahmi_sthiti", "wisdom", "liberation", "death", "moksha", "gita_2_72"]
+  },
+  {
+    "shloka": "तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया। उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः॥",
+    "translation": "Learn the truth by approaching a spiritual master. Inquire with humility, render service, and they will impart knowledge to you.",
+    "explanation": "True knowledge is passed from a realized master to a sincere seeker who is humble, inquisitive, and ready to serve.",
+    "keywords": ["teacher", "knowledge", "humility", "service", "truth", "guru", "gita_4_34"]
+  },
+  {
+    "shloka": "तस्मादसक्तः सततं कार्यं कर्म समाचर। असक्तो ह्याचरन् कर्म परं आप्नोति पूरुषः॥",
+    "translation": "Therefore, always perform your duty without attachment, for by doing so one attains the Supreme.",
+    "explanation": "Selfless action, performed without clinging to results, leads one to spiritual realization and the highest goal.",
+    "keywords": ["karma", "duty", "detachment", "supreme", "selfless_action", "gita_3_19"]
+  },
+  {
+    "shloka": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः। स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते॥",
+    "translation": "Whatever action a great person performs, others follow. The standard they set becomes the norm.",
+    "explanation": "Leaders have a responsibility to act with integrity, as their behavior shapes society’s actions and values.",
+    "keywords": ["leadership", "influence", "role_model", "society", "behavior", "gita_3_21"]
+  },
+  {
+    "shloka": "सिद्धिं प्राप्तो यथा ब्रह्म तथाप्नोति निबोध मे। समासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा॥",
+    "translation": "O Kaunteya, learn from Me briefly how one who has attained perfection reaches the Supreme through spiritual knowledge.",
+    "explanation": "Krishna prepares to describe the path by which a spiritually accomplished soul reaches union with the eternal.",
+    "keywords": ["perfection", "supreme", "spiritual_knowledge", "brahman", "liberation", "gita_18_50"]
+  },
+  {
+    "shloka": "श्रेयान् स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥",
+    "translation": "It is better to fail in one’s own duty than to succeed in the duty of another. Death in one's own duty is better; the duty of another brings fear.",
+    "explanation": "Everyone should follow their own path or nature (swadharma), even if it seems flawed, rather than imitate others.",
+    "keywords": ["dharma", "self_duty", "fear", "individuality", "authenticity", "gita_3_35"]
+  },
+  {
+    "shloka": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्। स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः॥",
+    "translation": "From whom all beings originate and by whom all is pervaded—worship Him through your duties and attain perfection.",
+    "explanation": "By dedicating one’s daily duties to the Divine source, one can achieve spiritual success and liberation.",
+    "keywords": ["karma", "divine", "duty", "worship", "perfection", "gita_18_46"]
+  },
+  {
+    "shloka": "अभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भव। मदर्थमपि कर्माणि कुर्वन् सिद्धिमवाप्स्यसि॥",
+    "translation": "If you cannot practice with devotion, then be devoted to My work. By performing actions for My sake, you will attain perfection.",
+    "explanation": "Even if unable to follow strict spiritual disciplines, one can achieve liberation through dedicated service to God.",
+    "keywords": ["devotion", "service", "karma_yoga", "practice", "god_centered_action", "gita_12_10"]
+  },
+  {
+    "shloka": "यान्ति देवव्रता देवान् पितॄन्यान्ति पितृव्रताः। भूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम्॥",
+    "translation": "Worshippers of the demigods go to the demigods, ancestors to the ancestors, spirits to the spirits, but My devotees come to Me.",
+    "explanation": "Krishna reveals that the ultimate destination depends on the object of one’s devotion. Those who worship Him reach His eternal abode.",
+    "keywords": ["worship", "devotion", "destination", "god", "gita_9_25"]
+  },
+  {
+    "shloka": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु। मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे॥",
+    "translation": "Always think of Me, become My devotee, worship Me, and offer your homage unto Me. Thus you will come to Me. I promise you this because you are very dear to Me.",
+    "explanation": "Krishna emphasizes loving devotion and surrender. The path to Him is through constant remembrance and heartfelt devotion.",
+    "keywords": ["devotion", "remembrance", "surrender", "krishna", "gita_18_65"]
+  },
+  {
+    "shloka": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज। अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥",
+    "translation": "Abandon all varieties of duties and simply surrender unto Me. I shall deliver you from all sinful reactions; do not fear.",
+    "explanation": "This is the ultimate teaching of the Gita. Surrender to God removes all fears and karmic bondage.",
+    "keywords": ["surrender", "moksha", "krishna", "salvation", "fearless", "gita_18_66"]
+  },
+  {
+    "shloka": "उद्धरेदात्मनाऽत्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+    "translation": "One must elevate oneself by one’s own mind, not degrade oneself. The mind is the friend of the conditioned soul, and his enemy as well.",
+    "explanation": "Your mind can either uplift or ruin you. Self-mastery begins with mental discipline.",
+    "keywords": ["self", "mind", "discipline", "upliftment", "inner_strength", "gita_6_5"]
+  },
+  {
+    "shloka": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥",
+    "translation": "Perform your duties equipoised, O Arjuna, abandoning all attachment to success or failure. Such equanimity is called Yoga.",
+    "explanation": "Yoga is not just posture—true yoga is balance in action, detachment, and inner peace.",
+    "keywords": ["yoga", "balance", "equanimity", "karma", "detachment", "gita_2_48"]
+  },
+  {
+    "shloka": "त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन। निर्द्वन्द्वो नित्यसत्त्वस्थो निर्योगक्षेम आत्मवान्॥",
+    "translation": "The Vedas deal with the three modes of material nature. O Arjuna, become transcendental to these modes, free from all dualities and established in the Self.",
+    "explanation": "Rise beyond the influence of nature's modes (sattva, rajas, tamas) to attain inner steadiness and spiritual focus.",
+    "keywords": ["gunas", "transcendence", "duality", "self", "veda", "gita_2_45"]
+  },
+  {
+    "shloka": "ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति। निर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते॥",
+    "translation": "He who neither hates nor desires, who is beyond dualities, is to be understood as truly renounced, and he is easily liberated from bondage.",
+    "explanation": "True renunciation is not about external acts but internal detachment from likes and dislikes.",
+    "keywords": ["renunciation", "detachment", "duality", "freedom", "bondage", "gita_5_3"]
+  },
+  {
+    "shloka": "सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम्। असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च॥",
+    "translation": "Though without senses, He shines through the functions of all senses. He is unattached, supports all, beyond the modes, and yet the enjoyer of the modes.",
+    "explanation": "This verse describes the paradoxical nature of the Supreme Being—beyond qualities yet the sustainer of all.",
+    "keywords": ["supreme", "god", "beyond_senses", "guna", "paradox", "gita_13_15"]
+  },
+  {
+    "shloka": "अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते। इति मत्वा भजन्ते मां बुधा भावसमन्विताः॥",
+    "translation": "I am the source of all spiritual and material worlds. Everything emanates from Me. The wise worship Me with devotion, knowing this.",
+    "explanation": "Recognizing Krishna as the origin of all inspires deep devotion among the wise.",
+    "keywords": ["source", "creation", "krishna", "worship", "wisdom", "gita_10_8"]
+  },
+  {
+    "shloka": "न जायते म्रियते वा कदाचि न्न्नायं भूत्वा भविता वा न भूयः। अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥",
+    "translation": "The soul is never born and never dies; it has neither come into being nor will it cease to be. It is unborn, eternal, ever-existing, and primeval. It is not slain when the body is slain.",
+    "explanation": "The soul is eternal, unaffected by birth or death. True self-realization begins with understanding this truth.",
+    "keywords": ["soul", "eternal", "birthless", "deathless", "self_realization", "gita_2_20"]
+  },
+  {
+    "shloka": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः। न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥",
+    "translation": "Weapons cannot cut the soul, fire cannot burn it, water cannot wet it, and the wind cannot dry it.",
+    "explanation": "The soul is indestructible and beyond physical harm. This reveals the immortal nature of our true self.",
+    "keywords": ["soul", "immortality", "indestructible", "eternal", "elements", "gita_2_23"]
+  },
+  {
+  "shloka": "तेषामेवानुकम्पार्थमहमज्ञानजं तमः। नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता॥",
+  "translation": "To show them special mercy, I, dwelling in their hearts, destroy the darkness born of ignorance with the shining lamp of knowledge.",
+  "explanation": "Krishna assures that for those who are devoted to Him, He personally dispels their ignorance. Through the inner light of wisdom, He removes the darkness clouding the soul’s understanding.",
+  "keywords": ["mercy", "knowledge", "ignorance", "light", "devotion", "krishna", "gita_10_11"]
+   },
+   {
+  "shloka": "अर्जुन उवाच । परं ब्रह्म परं धाम पवित्रं परमं भवान। पुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम्॥ आहुस्त्वामृषयः सर्वे देवर्षिर्नारदस्तथा। असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे॥",
+  "translation": "Arjuna said: You are the Supreme Brahman, the Supreme Abode, the Supreme Purifier, the Eternal Divine Person, the Primal God, the Unborn, the All-pervading. All the great sages—such as Narada, Asita, Devala, and Vyasa—have proclaimed this about You, and now You Yourself are declaring it to me.",
+  "explanation": "Arjuna acknowledges Krishna as the highest divinity, beyond material existence and time. He recognizes Krishna as the eternal and supreme truth, as validated not only by Krishna Himself but also by the great sages and seers of ancient times.",
+  "keywords": ["supreme", "brahman", "eternal", "purifier", "krishna", "arjuna", "gita_10_12", "gita_10_13"]
+   },
+   {
+  "shloka": "यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा। तत्तदेवावगच्छ त्वं मम तेजोंऽशसंभवम्॥",
+  "translation": "Know that whatever is glorious, prosperous, or powerful in any being is a manifestation of a spark of My splendor.",
+  "explanation": "Krishna tells Arjuna that all manifestations of greatness, beauty, and strength in the world are merely reflections of His divine power. He emphasizes that every glorious being or object derives its essence from Him.",
+  "keywords": ["vibhuti", "glory", "power", "prosperity", "divine", "splendor", "krishna", "gita_10_41"]
+   },
+   {
+  "shloka": "भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन। ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परंतप॥",
+  "translation": "Only by undivided devotion can I, in this form, be truly known and seen, and entered into, O Arjuna, scorcher of enemies.",
+  "explanation": "Lord Krishna explains to Arjuna that He can only be understood, seen, and attained in essence through exclusive and unwavering devotion. Intellectual understanding or ritual practices alone are insufficient—pure bhakti (devotion) is the key to truly experiencing the Divine.",
+  "keywords": ["devotion", "bhakti", "exclusive devotion", "Krishna", "spiritual realization", "Gita_11_54"]
+   },
+   {
+  "shloka": "मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः। निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव॥",
+  "translation": "He who works for Me, considers Me as the Supreme, is devoted to Me, is free from attachment, and bears no hatred toward any being—such a person, O Pāṇḍava, certainly comes to Me.",
+  "explanation": "Krishna outlines the qualities of a true devotee who reaches Him: one who performs actions as an offering to God, sees the Divine as the ultimate goal, is unattached to worldly outcomes, devoted with love, and treats all beings without enmity. Such selfless devotion and universal love lead to liberation.",
+  "keywords": ["devotion", "selfless action", "detachment", "universal love", "no hatred", "Gita_11_55"]
+   },
+   {
+  "shloka": "क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्। अव्यक्ता हि गतिर्दुःखं देहवद्भिरवाप्यते॥",
+  "translation": "Greater is the difficulty for those whose minds are set on the unmanifest. For the path of the unmanifest is hard to attain for embodied beings.",
+  "explanation": "Krishna explains that those who worship the formless, unmanifest aspect of the Divine face greater hardship, because it's difficult for people who are attached to the physical body and senses to grasp the abstract, formless concept of the Divine. The path of personal devotion (bhakti) is easier and more accessible.",
+  "keywords": ["difficulty", "formless worship", "unmanifest", "devotion", "embodied soul", "Gita_12_5"]
+   },
+   {
+  "shloka": "मय्येव मन आधत्स्व मयि बुद्धिं निवेशय। निवसिष्यसि मय्येव अत ऊर्ध्वं न संशयः॥",
+  "translation": "Fix your mind on Me alone, and let your intellect dwell in Me. Then you shall live in Me alone, thereafter—no doubt about it.",
+  "explanation": "Lord Krishna urges complete surrender of both mind and intellect to Him. By doing so, one attains union with the Divine and remains constantly in His presence, beyond all doubts or dualities.",
+  "keywords": ["surrender", "mind", "intellect", "devotion", "union with God", "Gita_12_8"]
+    },
+    {
+  "shloka": "अथ चित्तं समाधातुं न शक्नोषि मयि स्थिरम्। अभ्यासयोगेन ततो मामिच्छाप्तुं धनञ्जय॥",
+  "translation": "But if you are unable to fix your mind steadily on Me, then by the practice of yoga, seek to attain Me, O Dhananjaya (Arjuna).",
+  "explanation": "If one finds it difficult to focus the mind on God, then steady effort through disciplined practice (abhyāsa yoga) is recommended. Consistent practice gradually leads the seeker to divine realization.",
+  "keywords": ["practice", "discipline", "abhyasa", "focus", "mind control", "Gita_12_9"]
+    },
+    {
+  "shloka": "अभ्यासेऽप्यसमर्थोऽसि मत्कर्मपरमो भव। मदर्थमपि कर्माणि कुर्वन् सिद्धिमवाप्स्यसि॥",
+  "translation": "If you are incapable of even such practice, then engage in My work. Performing actions for My sake, you shall attain perfection.",
+  "explanation": "When a person finds even regular spiritual practice difficult, the Lord advises dedicating one’s daily actions to Him. By working selflessly for the divine purpose, perfection is eventually attained.",
+  "keywords": ["selfless action", "devotion", "karma yoga", "divine work", "practice", "Gita_12_10"]
+    },
+    {
+  "shloka": "सर्वयोनिषु कौन्तेय मूर्तयः सम्भवन्ति याः। तासां ब्रह्म महद्योनिरहं बीजप्रदः पिता॥",
+  "translation": "O Kaunteya (Arjuna), in all species of life that appear, the material nature is their mother, and I am the seed-giving father.",
+  "explanation": "Krishna reveals the origin of all living beings, stating that material nature (prakriti) is the womb from which all beings take birth, while He is the one who plants the seed of life — the conscious spirit soul. This verse emphasizes God’s role as the ultimate progenitor and unifier of all existence.",
+  "keywords": ["creation", "origin", "seed-giving father", "material nature", "universal father", "Gita_14_4"]
+    },
+    {
+  "shloka": "मां च योऽव्यभिचारेण भक्तियोगेन सेवते। स गुणान्समतीत्यैतान्ब्रह्मभूयाय कल्पते॥",
+  "translation": "One who engages in devotional service to Me without deviation, such a person transcends these modes of material nature and attains the level of Brahman.",
+  "explanation": "Krishna explains that unwavering devotion through bhakti-yoga allows a person to rise above the three gunas (modes of nature: sattva, rajas, tamas) and reach a spiritual state of unity with the Supreme — Brahman. It highlights devotion as a direct and powerful path to liberation.",
+  "keywords": ["bhakti yoga", "devotion", "transcendence", "gunas", "brahman", "liberation", "Gita_14_26"]
+   },
+   {
+  "shloka": "ब्रह्मणो हि प्रतिष्ठाऽहममृतस्याव्ययस्य च। शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च॥",
+  "translation": "I am the basis of the formless Brahman, the immortal, the imperishable, the eternal dharma, and the source of absolute bliss.",
+  "explanation": "Krishna declares that He is the foundation of Brahman itself — the eternal, indestructible, blissful spiritual reality. He is the source of the unchanging spiritual truth and ultimate happiness, affirming His supreme and all-encompassing nature.",
+  "keywords": ["brahman", "foundation", "eternal", "bliss", "dharma", "supreme", "Gita_14_27"]
+   },
+   {
+  "shloka": "निर्मानमोहा जितसङ्गदोषा अध्यात्मनित्या विनिवृत्तकामाः। द्वन्द्वैर्विमुक्ताः सुखदुःखसञ्ज्ञैर् गच्छन्त्यमूढाः पदमव्ययं तत्॥",
+  "translation": "Those who are free from pride and delusion, who have conquered the evil of attachment, who are always engaged in the Self, who are free from desires, and who are liberated from the dualities of pleasure and pain, go to that eternal abode.",
+  "explanation": "This verse outlines the qualities of individuals who attain the supreme, imperishable state. By transcending ego, attachment, desires, and the dualities of life such as joy and sorrow, they become wise (amūḍhāḥ) and realize the eternal goal — liberation or moksha.",
+  "keywords": ["ego", "attachment", "desirelessness", "duality", "liberation", "self-realization", "Gita_15_5"]
+   },
+   {
+  "shloka": "न तद्भासयते सूर्यो न शशाङ्को न पावकः। यद्गत्वा न निवर्तन्ते तद्धाम परमं मम॥",
+  "translation": "Neither the sun nor the moon nor fire can illuminate that supreme abode of Mine. Having gone there, one never returns.",
+  "explanation": "This verse refers to the ultimate spiritual destination — the Supreme Lord’s divine abode — which is self-luminous and beyond the physical world. Once a soul reaches this eternal realm, it does not return to the cycle of birth and death.",
+  "keywords": ["supreme abode", "divine light", "liberation", "moksha", "no return", "Gita_15_6"]
+   },
+   {
+  "shloka": "ममैवांशो जीव लोके जीवभूतः सनातनः। मनः षष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति॥",
+  "translation": "The living entities in this conditioned world are My eternal fragmental parts. But due to conditioned life, they are struggling very hard with the six senses, which include the mind.",
+  "explanation": "In this verse, Lord Krishna explains that every living being is a divine fragment of the Supreme. However, being in contact with material nature, the soul experiences suffering due to the pull of the senses and mind.",
+  "keywords": ["soul", "fragment", "Supreme", "material struggle", "mind", "senses", "Gita_15_7"]
+   },
+   {
+  "shloka": "सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च। वेदैश्च सर्वैरहमेव वेद्यः वेदान्तकृद्वेदविदेव चाहम्॥",
+  "translation": "I am seated in the hearts of all living beings. From Me come remembrance, knowledge, and forgetfulness. I alone am to be known through all the Vedas; I am indeed the compiler of Vedanta, and I am the knower of the Vedas.",
+  "explanation": "Krishna reveals that He resides in the heart of all beings and is the ultimate source of memory, wisdom, and even forgetfulness. The purpose of all the Vedas is to know Him, as He is both the author and the true knower of the Vedic scriptures.",
+  "keywords": ["heart", "knowledge", "memory", "forgetfulness", "Vedas", "Vedanta", "Krishna", "Gita_15_15"]
+   },
+   {
+  "shloka": "यो मामेवं असम्मूढो जानाति पुरुषोत्तमम्। स सर्वविद्भजति मां सर्वभावेन भारत॥",
+  "translation": "He who knows Me as the Supreme Divine Personality (Puruṣottama) without any doubt, such a person is the knower of everything, and he worships Me with all his heart, O descendant of Bharata.",
+  "explanation": "Krishna emphasizes that one who understands His true, supreme nature — free from delusion — is a person of complete knowledge. Such a person naturally surrenders and worships Krishna with full devotion and all their being.",
+  "keywords": ["puruṣottama", "supreme", "Krishna", "devotion", "worship", "knowledge", "Gita_15_19"]
+   },
+   {
+  "shloka": "शमो दमस्तपः शौचं क्षान्तिरार्जवमेव च ज्ञानं विज्ञानमास्तिक्यं  ब्रह्मकर्म स्वभावजम्॥",
+  "translation": "Tranquility, self-control, austerity, purity, tolerance, honesty, knowledge, wisdom, and faith in the spiritual — these are the natural duties of the brāhmaṇas, born of their own nature.",
+  "explanation": "Lord Krishna outlines the qualities that naturally arise in those born with the nature of a Brāhmaṇa. These qualities are not just external duties but internal characteristics such as peace of mind, discipline, tolerance, and spiritual knowledge, emphasizing a life of introspection and moral integrity.",
+  "keywords": ["brāhmaṇa", "tranquility", "self-control", "austerity", "purity", "knowledge", "wisdom", "spiritual", "Gita_18_42"]
+    },
+    {
+  "shloka": "ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति समः सर्वेषु भूतेषु मद्भक्तिं लभते पराम्॥",
+  "translation": "One who is thus transcendentally situated at once realizes the Supreme Brahman and becomes fully joyful. He never laments or desires anything. Being equally disposed to all living beings, he attains supreme devotional service unto Me.",
+  "explanation": "This verse describes the state of a person who has reached self-realization — the 'brahma-bhūta' state. Such a soul is peaceful, free from grief and desire, and treats all beings with equality. This inner balance paves the way for the highest form of devotion to the Supreme.",
+  "keywords": ["brahma-bhūta", "equanimity", "devotion", "no sorrow", "no desire", "equality", "self-realization", "Gita_18_54"]
+   },
+   {
+  "shloka": "भक्त्या मामभिजानाति यावान्यश्चास्मि तत्त्वतः ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्॥",
+  "translation": "By devotion, one truly understands Me — who I am and in what form. Having thus understood Me in truth, he enters into Me thereafter.",
+  "explanation": "Only through pure devotion can one fully comprehend the true nature and magnitude of the Supreme Being. Once such realization is attained, the devotee attains union with the Divine, transcending the cycle of birth and death.",
+  "keywords": ["devotion", "realization", "tattvataḥ", "enter into Me", "Bhagavad Gita", "Gita_18_55", "bhakti", "spiritual union"]
+   },
+   {
+  "shloka": "मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि अथ चेत्त्वमहङ्कारान्न श्रोष्यसि विनङ्क्ष्यसि॥",
+  "translation": "If your mind is fixed on Me, by My grace you shall overcome all obstacles. But if, due to ego, you do not listen, you shall perish.",
+  "explanation": "Surrendering the mind to the Supreme leads to divine support in overcoming life's difficulties. However, if one is ego-driven and refuses to follow divine guidance, they will be led to ruin.",
+  "keywords": ["ego", "grace", "obstacles", "surrender", "Bhagavad Gita", "Gita_18_58", "divine help", "self-destruction"]
+   },
+   {
+  "shloka": "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति भ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया॥",
+  "translation": "O Arjuna, the Supreme Lord dwells in the hearts of all beings, and by His divine energy, He causes them to revolve according to their karmas, as if mounted on a machine.",
+  "explanation": "The Lord resides within all living beings as the inner guide. Though we believe we act independently, it is under the Lord's control, driven by our own past actions and desires. This metaphor of a machine indicates that beings move in the material world as per divine orchestration.",
+  "keywords": ["Ishvara", "heart", "karma", "maya", "machine", "Bhagavad Gita", "Gita_18_61", "divine control"]
+   },
+   {
+  "shloka": "मन-मनाऽ भव मद्भक्तो मद्-याजी मां नमस्कुरु माम् एवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे॥",
+  "translation": "Always think of Me, become My devotee, worship Me, and offer your homage unto Me. Thus you will come to Me without fail. I promise you this because you are very dear to Me.",
+  "explanation": "Lord Krishna gives a loving assurance to Arjuna. He says that sincere devotion—expressed through constant remembrance, worship, and surrender—will certainly lead the devotee to union with Him. This verse highlights the power of pure bhakti (devotion) and God's personal commitment to His devotees.",
+  "keywords": ["devotion", "bhakti", "worship", "Krishna", "promise", "Gita_18_65", "love", "surrender"]
+   },
+   {
+  "shloka": "य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः॥",
+  "translation": "He who teaches this supreme secret to My devotees, showing the highest devotion to Me, shall undoubtedly come to Me.",
+  "explanation": "Lord Krishna explains that one who shares the sacred teachings of the Gita with others, especially with devotion and love towards Him, becomes extremely dear to Him. Such a person, having rendered a great service, is guaranteed liberation and union with the Divine.",
+  "keywords": ["Gita_18_68", "devotion", "sharing_knowledge", "guru", "Krishna", "bhakti", "liberation", "secret"]
+   },
+   {
+  "shloka": "न च तस्मान्मनुष्येषु कश्चिन्मे प्रियकृत्तमः भविता न च मे तस्माद् न्यः प्रियतरः भुवि॥",
+  "translation": "There is no one among men who does dearer service to Me than he; nor shall there ever be one more dear to Me on earth.",
+  "explanation": "Lord Krishna emphasizes the supreme value of spreading the teachings of the Gita. The person who engages in this act of spiritual service is most beloved to the Divine, and there will never be anyone dearer in the future. This highlights the sacred responsibility and reward of guiding others toward spiritual wisdom.",
+  "keywords": ["Gita_18_69", "devotion", "service", "spiritual_teaching", "dearest_to_Krishna", "bhakti", "guru", "love"]
+   },
+
+   {
+  "shloka": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥",
+  "translation": "Wherever there is Krishna, the master of yoga, and wherever there is Arjuna, the supreme archer, there also will surely be prosperity, victory, glory, and righteousness. This is my opinion.",
+  "explanation": "Sanjaya concludes the Gita with a powerful affirmation: where divine wisdom (Krishna) and dedicated action (Arjuna) are present together, success is inevitable. This verse signifies the union of spiritual insight and righteous action as the path to victory and prosperity.",
+  "keywords": ["Gita_18_78", "Krishna", "Arjuna", "victory", "prosperity", "righteousness", "yoga", "glory"]
+   }
+   ,
+   {
+  "shloka": "वीतरागभयक्रोधा मन्मया मामुपाश्रिताः । बहवो ज्ञानतपसा पूता मद्भावमागताः ॥",
+  "translation": "Being freed from attachment, fear, and anger, absorbed in Me and taking refuge in Me, many persons in the past became purified by knowledge of Me—and thus they all attained transcendental love for Me.",
+  "explanation": "Anxiety is fueled by fear and anger. This verse encourages surrender and purification through wisdom and devotion as a way to peace.",
+  "keywords": ["fear", "anxiety", "purification", "devotion", "peace"]
+  },
+  {
+  "shloka": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः । हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥",
+  "translation": "He by whom the world is not agitated and who cannot be agitated by the world, who is freed from joy, envy, fear, and anxiety—he is dear to Me.",
+  "explanation": "This verse defines the peaceful soul. To not be disturbed by the world, nor disturb others, and remain calm amidst turmoil, is the antidote to anxiety.",
+  "keywords": ["calm", "anxiety", "disturbance", "peace", "fear"]
+  },
+  {
+    "shloka": "मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥",
+    "translation": "Dedicate all your actions to Me, with your mind focused on the Self, freeing yourself from longing and selfishness, and fight without mental agitation.",
+    "explanation": "When you feel demotivated, Krishna advises to let go of selfish expectations and perform duties as an offering to a higher cause. This brings inner strength and clarity.",
+    "keywords": ["motivation", "focus", "purpose", "selflessness", "action"]
+  },
+  {
+    "shloka": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते । क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥",
+    "translation": "Do not yield to this unmanliness, O Partha! It does not befit you. Give up this petty weakness of heart and arise, O scorcher of enemies!",
+    "explanation": "Krishna directly calls Arjuna to rise above weakness and take charge. It’s a powerful motivational push to act despite fear or doubt.",
+    "keywords": ["courage", "motivation", "strength", "weakness", "uplift"]
+  },
+  {
+    "shloka": "धृत्या यया धारयते मनःप्राणेन्द्रियक्रियाः । योगेनाव्यभिचारिण्या धृतिः सा पार्थ सात्त्विकी ॥",
+    "translation": "The unwavering determination by which one controls the activities of the mind, life force, and senses through the practice of yoga is sattvic (pure) determination, O Arjuna.",
+    "explanation": "Low motivation is a sign of disturbed willpower. This shloka emphasizes the importance of steady practice (sattvic dhriti) to maintain resolve.",
+    "keywords": ["willpower", "steadiness", "focus", "motivation", "yoga"]
+  },
+   {
+    "shloka": "स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥",
+    "translation": "It is better to die performing one's own duty (svadharma) than to follow the duty of another; the duty of another brings fear and danger.",
+    "explanation": "Krishna emphasizes the importance of following one’s own path, even if it seems less glamorous. Career confusion often stems from comparing oneself to others—this verse reminds you to focus on your true calling.",
+    "keywords": ["career", "confusion", "duty", "svadharma", "purpose"]
+  },
+  {
+    "shloka": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+    "translation": "You have the right to perform your duties, but never to the fruits of those actions. Let not the results be your motive, nor be attached to inaction.",
+    "explanation": "When confused about outcomes, focus on the process. This shloka encourages us to act without being paralyzed by thoughts of success or failure.",
+    "keywords": ["career", "focus", "confusion", "action", "results"]
+  },
+  {
+    "shloka": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+    "translation": "Perform your duties established in yoga, abandoning attachment, and remaining even-minded in success and failure. Such equanimity is called yoga.",
+    "explanation": "For those unsure of what path to follow, this shloka teaches to stay balanced and act with inner discipline—this helps clarity emerge from the action itself.",
+    "keywords": ["career", "clarity", "equanimity", "balance", "yoga"]
+  },
+  {
+    "shloka": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+    "translation": "Perform your duties established in yoga, abandoning attachment, and remaining even-minded in success and failure. Such equanimity is called yoga.",
+    "explanation": "This verse encourages staying balanced in both success and failure. When work stress arises due to pressure or outcomes, practicing equanimity helps reduce mental turmoil.",
+    "keywords": ["work stress", "equanimity", "balance", "karma yoga", "outcomes"]
+  },
+  {
+    "shloka": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥",
+    "translation": "Better is one’s own imperfect duty than the perfect duty of another. Performing the duty ordained by one’s own nature, one does not incur sin.",
+    "explanation": "Much work stress comes from trying to meet external expectations. This verse reminds you to stay true to your natural path, even if it's challenging.",
+    "keywords": ["work stress", "self-alignment", "authenticity", "dharma", "expectations"]
+  },
+  {
+    "shloka": "मत्तः स्मृतिर्ज्ञानमपोहनं च ।",
+    "translation": "From Me come memory, knowledge, and the loss thereof.",
+    "explanation": "In stressful moments when clarity seems lost, this line reassures that divine support is always available—for memory, learning, and inner guidance.",
+    "keywords": ["work stress", "clarity", "knowledge", "memory", "inner strength"]
+  },
+  {
+    "shloka": "द्वेष्टि न कञ्चनापि; मैत्रः करुण एव च । निर्ममो निरहंकारः समदुःखसुखः क्षमी ॥",
+    "translation": "He who hates no one, is friendly and compassionate, free from possessiveness and ego, balanced in happiness and distress, and forgiving — such a person is dear to Me.",
+    "explanation": "This verse highlights the ideal traits in a relationship — compassion, lack of ego, forgiveness, and emotional balance — which help resolve conflicts and nurture love.",
+    "keywords": ["relationship", "forgiveness", "compassion", "ego", "balance"]
+  },
+  {
+    "shloka": "अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम् । आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥",
+    "translation": "Humility, unpretentiousness, non-violence, forgiveness, uprightness, service to the guru, purity, steadfastness, and self-control are divine qualities.",
+    "explanation": "Sustaining relationships requires inner virtues like humility, patience, and non-violence in speech and actions. These divine qualities lead to mutual respect and healing.",
+    "keywords": ["relationship", "humility", "patience", "divine qualities", "conflict resolution"]
+  },
+  {
+    "shloka": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥",
+    "translation": "Treating happiness and distress, gain and loss, victory and defeat the same, prepare yourself for your duty. In this way, you will not incur sin.",
+    "explanation": "When emotions swing due to relationship ups and downs, this verse advises emotional steadiness. Act with integrity, without becoming reactive to results.",
+    "keywords": ["relationship", "emotional balance", "stability", "duty", "conflict"]
+  },
+  {
+    "shloka": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+    "translation": "You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.",
+    "explanation": "Future anxiety often stems from obsession with outcomes. Krishna teaches us to focus on sincere effort without attachment to results, which eases worry and builds inner peace.",
+    "keywords": ["future", "anxiety", "results", "karma", "detachment"]
+  },
+  {
+    "shloka": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+    "translation": "Perform your duties established in yoga, O Arjuna, abandoning attachment and remaining even-minded in success and failure. Such equanimity is called yoga.",
+    "explanation": "This verse encourages calm acceptance of whatever the future holds, teaching us that inner stability—not external outcomes—defines true success.",
+    "keywords": ["future", "anxiety", "equanimity", "yoga", "detachment"]
+  },
+  {
+    "shloka": "न त्वं शोचितुमर्हसि आत्मानं वा मित्रं वा रिपुं वा ।",
+    "translation": "You should not grieve for yourself, for friends, or even for enemies.",
+    "explanation": "This subtle guidance helps us let go of unnecessary worry about ourselves or others. Future anxiety lessens when we accept that change and uncertainty are part of life’s design.",
+    "keywords": ["future", "anxiety", "grief", "acceptance", "peace"]
+  },
+   {
+    "shloka": "स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ।",
+    "translation": "It is better to die in one’s own duty than to follow another’s path, which is fraught with fear.",
+    "explanation": "Even when under family pressure, it's wiser to stay true to your own path and calling rather than blindly following others.",
+    "keywords": ["family", "pressure", "duty", "self-identity", "courage"]
+  },
+  {
+    "shloka": "समत्वं योग उच्यते ।",
+    "translation": "Equanimity is called Yoga.",
+    "explanation": "During exam stress, maintaining mental balance without being attached to success or failure is the true path of yoga.",
+    "keywords": ["exam", "stress", "balance", "focus", "calm"]
+  },
+  {
+    "shloka": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च ।",
+    "translation": "Therefore, always think of Me and do your duty.",
+    "explanation": "When direction feels lost, remembering the divine and continuing with mindful action brings clarity and purpose.",
+    "keywords": ["direction", "confusion", "focus", "clarity", "purpose"]
+  },
+  {
+    "shloka": "न हि कल्याणकृत्कश्चिद् दुर्गतिं तात गच्छति ।",
+    "translation": "One who does good is never overcome by evil.",
+    "explanation": "Fear of rejection lessens when we trust that sincere efforts never go to waste, even if immediate results fall short.",
+    "keywords": ["rejection", "fear", "interviews", "effort", "trust"]
+  },
+  {
+    "shloka": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।",
+    "translation": "Whatever a great person does, others follow.",
+    "explanation": "True leadership is built not by words but through consistent, exemplary action that inspires others.",
+    "keywords": ["leadership", "example", "inspiration", "influence", "growth"]
+  },
+  {
+    "shloka": "अनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।",
+    "translation": "One who performs their duty without attachment to results is truly wise.",
+    "explanation": "Patience in career means focusing on your actions daily without being anxious for instant success.",
+    "keywords": ["career", "patience", "progress", "work", "detachment"]
+  },
+   {
+    "shloka": "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया ।",
+    "translation": "O Arjuna, that Supreme Person is attained only by undivided devotion.",
+    "explanation": "The meaning of life unfolds through devotion and connection to the eternal truth beyond material existence.",
+    "keywords": ["life", "meaning", "devotion", "eternal", "purpose"]
+  },
+  {
+    "shloka": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज ।",
+    "translation": "Abandon all varieties of duties and just surrender unto Me.",
+    "explanation": "Surrendering to divine will dissolves confusion and aligns you with the higher cosmic order.",
+    "keywords": ["surrender", "divine", "will", "trust", "grace"]
+  },
+  {
+    "shloka": "संशयात्मा विनश्यति ।",
+    "translation": "The doubting soul is doomed.",
+    "explanation": "Without faith, spiritual progress falters. Belief is the bridge between effort and fulfillment.",
+    "keywords": ["faith", "doubt", "belief", "clarity", "confidence"]
+  },
+  {
+    "shloka": "क्षत्रियस्य च धर्मोऽयम् ।",
+    "translation": "This is the righteous path for a warrior.",
+    "explanation": "Understanding your dharma—your duty aligned with your nature—is essential to living a fulfilling and righteous life.",
+    "keywords": ["dharma", "duty", "righteousness", "purpose", "karma"]
+  },
+  {
+    "shloka": "त्यक्त्वा कर्म-फलासङ्गं नित्य-तृप्तो निराश्रयः ।",
+    "translation": "Giving up attachment to the results of actions, always content, independent of any support.",
+    "explanation": "Detachment brings true freedom and peace; renouncing the fruit of action allows inner stability.",
+    "keywords": ["detachment", "renunciation", "freedom", "peace", "action"]
+  },
+  {
+    "shloka": "शान्तिम् नियच्छति आत्मनि एव ।",
+    "translation": "Peace is attained only in the self.",
+    "explanation": "True peace of mind does not come from external circumstances, but from internal self-realization.",
+    "keywords": ["peace", "mind", "self", "tranquility", "inner calm"]
+  },
+  {
+    "shloka": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।",
+    "translation": "Those who worship Me with exclusive devotion, I take care of their needs.",
+    "explanation": "The power of prayer lies in unwavering devotion—divine help flows where sincere faith resides.",
+    "keywords": ["prayer", "faith", "devotion", "trust", "support"]
+  },
+   {
+    "shloka": "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन ।",
+    "translation": "O Arjuna, in this world, the resolute intelligence is single-pointed.",
+    "explanation": "In moments of confusion, focus and clarity of purpose help in making the right choices.",
+    "keywords": ["confusion", "choices", "focus", "clarity"]
+  },
+  {
+    "shloka": "श्रेयान् स्वधर्मो विगुणः परधर्मात् स्वनुष्ठितात् ।",
+    "translation": "Better is one’s own duty imperfectly performed than the duty of another well executed.",
+    "explanation": "In moral dilemmas, following your own righteous path brings inner peace, even if it's difficult.",
+    "keywords": ["moral", "dilemma", "dharma", "right", "wrong"]
+  },
+  {
+    "shloka": "तस्मादसक्तः सततं कार्यं कर्म समाचर ।",
+    "translation": "Therefore, always perform your duty without attachment.",
+    "explanation": "At life’s crossroads, continue your duty with detachment. Trusting action over indecision guides progress.",
+    "keywords": ["crossroads", "decision", "karma", "path"]
+  },
+  {
+    "shloka": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।",
+    "translation": "Perform your prescribed duty, for action is better than inaction.",
+    "explanation": "Right actions stem from conscious effort rooted in dharma. Doing nothing invites more confusion.",
+    "keywords": ["right", "wrong", "action", "karma"]
+  },
+  {
+    "shloka": "मां हि पार्थ व्यपाश्रित्य येऽपि स्यु: पापयोनय: ।",
+    "translation": "Even those born in sinful births, if they take shelter in Me, attain the supreme destination.",
+    "explanation": "Trust the divine process. Sincere surrender overcomes all limitations and purifies outcomes.",
+    "keywords": ["trust", "process", "divine", "surrender"]
+  },
+  {
+    "shloka": "न तेषां योगविभ्रष्टः विनश्यति ।",
+    "translation": "One who falls from the path of yoga is never lost.",
+    "explanation": "Living in the present with effort and sincerity ensures that no progress is ever wasted.",
+    "keywords": ["present", "focus", "effort", "mindfulness"]
+  },
+  {
+    "shloka": "न त्वं शोचितुमर्हसि आत्मानं वा मित्रं वा रिपुं वा ।",
+    "translation": "You should not grieve for yourself, for friends, or even for enemies.",
+    "explanation": "This subtle guidance helps us let go of unnecessary worry about ourselves or others. Future anxiety lessens when we accept that change and uncertainty are part of life’s design.",
+    "keywords": ["future", "anxiety", "grief", "acceptance", "peace"]
+  },
+  {
+    "shloka": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदु:खदा: ।",
+    "translation": "O son of Kunti, the contact with the senses gives cold and heat, happiness and distress.",
+    "explanation": "Feelings like sadness and depression arise and pass. Endure them with strength, they do not define you.",
+    "keywords": ["depression", "sadness", "mind", "resilience"]
+  },
+  {
+    "shloka": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु ।",
+    "translation": "He who is temperate in eating, sleeping, working and recreation can mitigate all sorrows.",
+    "explanation": "Balanced living helps in reducing stress and maintaining mental harmony.",
+    "keywords": ["stress", "balance", "health", "temperance"]
+  },
+  {
+    "shloka": "असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।",
+    "translation": "The mind is restless and difficult to control, but it can be conquered by practice and detachment.",
+    "explanation": "Overthinking is a result of an uncontrolled mind. Discipline and practice bring peace.",
+    "keywords": ["overthinking", "mind", "discipline", "control"]
+  },
+  {
+    "shloka": "एकाकी यतचित्तात्मा निराशीरपरिग्रहः ।",
+    "translation": "The yogi should remain alone, with mind and body controlled, free from desire and possessions.",
+    "explanation": "Even in loneliness, a calm mind connected with the self finds inner companionship.",
+    "keywords": ["loneliness", "solitude", "mind", "inner peace"]
+  },
+  {
+    "shloka": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।",
+    "translation": "Let a man lift himself by his own self alone and not degrade himself.",
+    "explanation": "You are your best guide. Fear and insecurity lose strength when self-confidence is embraced.",
+    "keywords": ["fear", "insecurity", "self", "upliftment"]
+  },
+  {
+    "shloka": "सुखदु:खे समे कृत्वा लाभालाभौ जयाजयौ ।",
+    "translation": "Treating happiness and distress, gain and loss, victory and defeat with equanimity.",
+    "explanation": "Let go of guilt and regret. Stay balanced and focus on the present moment’s opportunity.",
+    "keywords": ["guilt", "regret", "balance", "present"]
+  },
+  {
+    "shloka": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।",
+    "translation": "From anger arises delusion; from delusion, loss of memory; from loss of memory, destruction of intellect.",
+    "explanation": "Anger clouds judgment. Awareness helps break the cycle of impulsive emotion.",
+    "keywords": ["anger", "management", "clarity", "self-control"]
+  },
+  {
+    "shloka": "अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ।",
+    "translation": "I shall deliver you from all sinful reactions. Do not fear.",
+    "explanation": "Forgiveness, both of self and others, liberates the soul. Let go and rise.",
+    "keywords": ["forgiveness", "self", "others", "freedom"]
+  },
+  {
+    "shloka": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।",
+    "translation": "Let a person uplift himself by his own self.",
+    "explanation": "Your worth is inherent. Self-love is the first step to true spiritual strength.",
+    "keywords": ["self-worth", "self-love", "value", "confidence"]
+  },
+  {
+    "shloka": "न हि प्रहृष्येत् प्रियं प्राप्य नोद्विजेत् प्राप्य चाप्रियम् ।",
+    "translation": "He who neither rejoices on obtaining the pleasant nor grieves on obtaining the unpleasant.",
+    "explanation": "Jealousy fades when you cultivate contentment and inner balance.",
+    "keywords": ["jealousy", "envy", "contentment", "balance"]
+  },
+  {
+    "shloka": "शक्तोऽपि न निवर्तेत ज्ञानी युक्तः समाहितः ।",
+    "translation": "Even a wise man, though capable, remains detached and self-controlled.",
+    "explanation": "Mind control is developed through discipline and focus, leading to wisdom and strength.",
+    "keywords": ["mind", "control", "discipline", "focus"]
+  },
+  {
+    "shloka": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।",
+    "translation": "Treating happiness and distress, gain and loss, victory and defeat with equanimity.",
+    "explanation": "Equanimity is the key to peace—balanced in both success and failure, one remains wise.",
+    "keywords": ["equanimity", "balance", "success", "failure"]
+  },
+  {
+    "shloka": "मौनं च सदा साधुना विवेकिना ध्याननिष्ठेन च भावितं चेतसा ।",
+    "translation": "Silence is a virtue of the wise who are established in contemplation.",
+    "explanation": "Silence empowers self-awareness. In stillness, the truth is heard clearly.",
+    "keywords": ["silence", "power", "wisdom", "contemplation"]
+  }
+
+]
